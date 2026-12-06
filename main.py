@@ -1,8 +1,8 @@
 import requests
 
 
-def ambil_user(MRaysa23):
-    url = f"https://api.github.com/users/{MRaysa23}"
+def ambil_user(username):
+    url = f"https://api.github.com/users/{username}"
 
     try:
         response = requests.get(url, timeout=10)
@@ -15,8 +15,8 @@ def ambil_user(MRaysa23):
     except requests.RequestException:
         return None
 
-def ambil_repo(MRaysa23):
-    url = f"https://api.github.com/users/{MRaysa23}/repos"
+def ambil_repo(username):
+    url = f"https://api.github.com/users/{username}/repos"
 
     try:
         response = requests.get(url, timeout=10)
