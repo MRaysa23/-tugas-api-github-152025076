@@ -28,3 +28,13 @@ def ambil_repo(MRaysa23):
 
     except requests.RequestException:
         return None
+
+def tampilkan_profil(data):
+    print("\n===== GITHUB PROFILE =====")
+    print(f"Username       : {data['login']}")
+    print(f"Nama           : {data['name']}")
+    print(f"Public Repos   : {data['public_repos']}")
+    print(f"Followers      : {data['followers']}")
+    print(f"Following      : {data['following']}")
+    print(f"Created At     : {data['created_at']}")
+    print("==========================")
