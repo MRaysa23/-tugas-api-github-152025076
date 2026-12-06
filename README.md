@@ -30,10 +30,10 @@ python main.py
 Masukan usn Github yang ingin dicari.
 
 ## Hasil Program
-![alt text](image.png)
+![Hasil Program](screenshot/image.png)
 
 ## Riwayat Commit
 Input hasil perintah:
 git log --oneline
 
-![alt text](image-1.png)
+![Riwayat Commit](screenshot/image-1.png)
